@@ -52,8 +52,11 @@ Scroll Wheel – dynamically changes the value of K (the number of neighbors).
 ## 🕹️ Controls
 
 🖱️ Left Click:	Select a query point
+
 🔁 Mouse Scroll:	Increase / decrease the number of neighbors (K)
+
 🔲 Resize Window:	Automatically adjusts OpenGL viewport
+
 ❌ ESC / Close:	Exit program
 
 ## 📸 Example
